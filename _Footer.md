@@ -9,3 +9,10 @@
 
 May 20, 2024
 Ryan updated firmware from 2.3.3 to 2.3.5 via an SD card, then got octoprint to connect. Then we tried to home the machine and it went a little crazy maxing out the y axis and refusing to be interrupted so we had to hard boot / pull the plug. On restarting the machine would 
+
+## PID tune 6/20/24
+
+Recv: PID Autotune finished! Put the last Kp, Ki and Kd constants from below into Configuration.h
+Recv: #define DEFAULT_Kp 34.43
+Recv: #define DEFAULT_Ki 3.53
+Recv: #define DEFAULT_Kd 84.00
