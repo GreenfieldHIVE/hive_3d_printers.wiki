@@ -16,3 +16,5 @@ Recv: PID Autotune finished! Put the last Kp, Ki and Kd constants from below int
 Recv: #define DEFAULT_Kp 34.43
 Recv: #define DEFAULT_Ki 3.53
 Recv: #define DEFAULT_Kd 84.00
+
+<img width="986" alt="image" src="https://github.com/GreenfieldHIVE/hive_3d_printers/assets/321077/7bff475c-5389-4443-8fe3-37e29a6d0e46">
